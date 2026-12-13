@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Javariau Bintang Muharram, Informatics student and aspiring Software Developer." />
+    <title>Javariau Bintang — Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark">JB</span>
+          <span>Javariau</span>
+        </a>
+
+        <div class="nav-actions">
+          <button class="icon-button menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+          <div class="nav-links" id="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+            <button class="icon-button theme-button" type="button" aria-label="Switch color theme">◐</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="top">
+        <div>
+          <div class="eyebrow"><span class="status-dot"></span> Open for internship opportunities</div>
+          <h1>Javariau B.<br /><em>Bintang</em></h1>
+          <p class="hero-copy">Informatics Engineering student focused on building web applications, backend systems, and database-driven solutions. Interested in software engineering and web application security.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="https://github.com/javariau" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Profile summary">
+          <dl>
+            <div><dt>University</dt><dd>Universitas Nusa Putra</dd></div>
+            <div><dt>Focus</dt><dd>Software Development And IoT (Internet of Things) </dd></div>
+            <div><dt>Based in</dt><dd>Indonesia</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">01 / About</span><h2>Learning by building.</h2></div>
+            <p>I enjoy understanding systems end to end—from interfaces and application logic to databases and infrastructure.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="profile-card" aria-label="Monogram JB"><div class="profile-monogram">JB</div></div>
+            <div class="about-copy">
+              <h3>Student, developer, and continuous learner.</h3>
+              <p>I am studying Informatics Engineering at Universitas Nusa Putra and learning to build web applications from the interface to the application and database layers. My interests include full-stack web development, backend development, database engineering, frontend development, software engineering, and web application security.</p>
+              <p>I learn through implementation: developing project features, reviewing technical decisions, testing behavior, and documenting the process. I am looking for opportunities to deepen that experience through a Software Developer or Web Developer internship.</p>
+              <div class="about-meta">
+                <div><span>Education</span><strong>Informatics Engineering</strong></div>
+                <div><span>Career goal</span><strong>Software Developer Intern</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">02 / Selected work</span><h2>Projects.</h2></div>
+            <p>A selection of web, mobile, and simulation work. Project status is shown transparently.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card featured">
+              <div class="project-preview" aria-label="TimeTrack project preview"><div class="preview-window"></div></div>
+              <div class="project-body">
+                <div class="project-top"><h3>TimeTrack</h3><span class="status">Website live</span></div>
+                <p>A digital learning platform for Indonesian history, with interactive study materials and gamified learning elements.</p>
+                <p class="project-role"><strong>My role:</strong> Chief Technology Officer (CTO). I contribute to technical structure, backend and database considerations, and coordination of the system implementation.</p>
+                <div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Supabase</span></div>
+                <div class="project-links">
+                  <a href="timetrack.html">View details ↗</a>
+                  <a href="https://timetrack.my.id/" target="_blank" rel="noreferrer">Live demo ↗</a>
+                  <a href="https://github.com/javariau/webtimev22" target="_blank" rel="noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview" aria-label="LaporJalan mobile app concept"><div class="preview-civic"></div></div>
+              <div class="project-body">
+                <div class="project-top"><h3>LaporJalan</h3><span class="status">Concept / Prototype</span></div>
+                <p>A concept for reporting public facility and service issues, including a proposed report verification process.</p>
+                <p class="project-role"><strong>Status:</strong> Prototype only. Backend functionality is planned and is not presented as an implemented feature.</p>
+                <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Backend planned</span></div>
+                <div class="project-links"><a href="laporjalan.html">View details ↗</a></div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview" aria-label="Webots drone simulation preview"><div class="preview-drone"></div></div>
+              <div class="project-body">
+                <div class="project-top"><h3>Webots Drone</h3><span class="status">In progress</span></div>
+                <p>A drone simulation used to explore sensors, actuators, motor mixing, PID control, and flight stability.</p>
+                <p class="project-role"><strong>Status:</strong> Ongoing experiment. Stability and test outcomes will be documented only when verified.</p>
+                <div class="tags"><span class="tag">Python</span><span class="tag">Webots</span><span class="tag">PID control</span></div>
+                <div class="project-links">
+                  <a href="webots-drone.html">View details ↗</a>
+                  <a href="https://github.com/javariau/webots-drone" target="_blank" rel="noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">03 / Skills</span><h2>Technical toolkit.</h2></div>
+            <p>Skill labels describe actual use and learning context without implying professional-level expertise.</p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-group"><h3>Programming Languages</h3><ul class="skill-list"><li>JavaScript <span>Used in projects</span></li><li>Python <span>Learning</span></li><li>Dart <span>Exploring</span></li></ul></article>
+            <article class="skill-group"><h3>Frontend Development</h3><ul class="skill-list"><li>HTML <span>Used in projects</span></li><li>CSS <span>Used in projects</span></li><li>Flutter <span>Exploring</span></li></ul></article>
+            <article class="skill-group"><h3>Backend Development</h3><ul class="skill-list"><li>Node.js <span>Used in projects</span></li><li>Express.js <span>Used in projects</span></li><li>Web application security <span>Learning</span></li></ul></article>
+            <article class="skill-group"><h3>Database</h3><ul class="skill-list"><li>SQL <span>Learning</span></li><li>PostgreSQL <span>Learning</span></li><li>Supabase <span>Used in projects</span></li></ul></article>
+            <article class="skill-group"><h3>Tools &amp; Technologies</h3><ul class="skill-list"><li>Git <span>Used in projects</span></li><li>GitHub <span>Used in projects</span></li><li>VS Code <span>Used regularly</span></li><li>Webots <span>Used in projects</span></li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="section-kicker">04 / Experience &amp; Achievements</span><h2>Project involvement.</h2></div>
+            <p>Relevant responsibilities and activities, without unverified titles or achievements.</p>
+          </div>
+
+          <div class="experience-list">
+            <article class="experience-item">
+              <div class="experience-header"><h3>Chief Technology Officer — TimeTrack</h3><span class="status">Project role</span></div>
+              <div class="experience-body"><p>Contributing to technical planning and system structure for a digital Indonesian history learning platform. Responsibilities include technology coordination, backend and database considerations, and documentation of the implementation.</p></div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-header"><h3>P2MW — Student Activity</h3><span class="status">Experience listed</span></div>
+              <div class="experience-body"><p>Participated in P2MW activities. Role, duration, and measurable contributions can be added after verification.</p></div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-header"><h3>KMI Expo — Student Activity</h3><span class="status">Experience listed</span></div>
+              <div class="experience-body"><p>Participated in KMI Expo. Project, responsibility, and achievement details can be added after verification.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <div class="contact-inner">
+          <span class="section-kicker">05 / Contact</span>
+          <h2>Let’s build something meaningful.</h2>
+          <div class="contact-links">
+            <a class="button button-primary" href="https://github.com/javariau" target="_blank" rel="noreferrer" style="background: var(--accent); color: #171817; border-color: var(--accent);">Visit GitHub ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container"><span>© 2026 Javariau Bintang Muharram</span><span>Built as a lightweight static portfolio</span></footer>
+
+    <script>
+      const root = document.documentElement;
+      const themeButton = document.querySelector('.theme-button');
+      const menuButton = document.querySelector('.menu-button');
+      const navLinks = document.querySelector('.nav-links');
+
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme) root.dataset.theme = savedTheme;
+
+      themeButton.addEventListener('click', () => {
+        const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = nextTheme;
+        localStorage.setItem('portfolio-theme', nextTheme);
+      });
+
+      menuButton.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+        menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+      });
+
+      navLinks.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+      }));
+    </script>
+  </body>
+</html>
